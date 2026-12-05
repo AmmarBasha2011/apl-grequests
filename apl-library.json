@@ -1,0 +1,20 @@
+{
+  "name": "grequests",
+  "package": "grequests",
+  "version": "1.0.0",
+  "title": "مكتبة grequests — مكتبة grequests للغة APL للغة APL",
+  "description": "مكتبة grequests للغة APL. كلمات عربية للغة APL تلف حزمة grequests.",
+  "entry": "grequests_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "grequests"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "grequests"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-grequests"
+}
