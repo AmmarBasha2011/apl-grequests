@@ -3,7 +3,7 @@
  "package": "grequests",
  "version": "1.0.0",
  "title": "مكتبة grequests للغة APL",
- "description": "مكتبة grequests للغة APL. كلمات عربية للغة APL تلف حزمة grequests.",
+ "description": "طلبات HTTP غير متزامنة بأسماء عربية: إرسال الطلبات دفعة واحدة.",
  "entry": "grequests_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
